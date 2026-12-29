@@ -1,0 +1,6 @@
+pandas
+matplotlib
+scikit-learn==1.10.0
+streamlit
+plotly
+joblib
